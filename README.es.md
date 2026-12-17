@@ -4,8 +4,6 @@ Aplicación de línea de comandos desarrollada en Python para gestionar las cola
 
 Cuando un cliente llega a la sucursal, recibe un ticket numerado y queda registrado en la cola correspondiente. Cada agente atiende un servicio específico y llama al siguiente cliente de su propia cola, sin necesidad de recorrer los tickets de otros servicios.
 
-Este proyecto se desarrolló como parte de una actividad educativa de **4Geeks Academy**.
-
 ## Funcionalidades
 
 - **Emisión de tickets:** Registrar clientes y asignarlos a una cola de servicio.
