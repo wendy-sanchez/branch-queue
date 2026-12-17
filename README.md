@@ -4,8 +4,6 @@ A Python command-line application that manages customer waiting queues for a fic
 
 Customers receive sequentially numbered tickets when they arrive. Each bank agent handles a specific service and calls the next customer from their own queue, without having to search through customers waiting for other services.
 
-This project was developed as part of an educational assignment at **4Geeks Academy**.
-
 ## Features
 
 - **Ticket issuance:** Register customers and assign them to a service queue.
